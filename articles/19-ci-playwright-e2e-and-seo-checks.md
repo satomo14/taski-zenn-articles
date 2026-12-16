@@ -1,5 +1,5 @@
 ---
-title: "【個人開発SaaS】「プッシュ後に本番で気づく」を潰す！GitHub Actions CIにPlaywright E2E・SEO差分・Edge/MCP検証を組み込んだ話"
+title: "【個人開発SaaS】「本番で壊れる」を潰す！CIにPlaywright E2E・SEO差分・Edge/MCP検証を入れた話"
 emoji: "🛡️"
 type: "tech"
 topics: ["githubactions", "playwright", "vitest", "ci", "個人開発"]
